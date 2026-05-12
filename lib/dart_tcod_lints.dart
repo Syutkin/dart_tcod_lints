@@ -7,8 +7,6 @@ PluginBase createPlugin() => _DartTcodLints();
 final class _DartTcodLints extends PluginBase {
   @override
   List<LintRule> getLintRules(CustomLintConfigs configs) {
-    return const [
-      OwnedNativeResourceMustBeDisposed(),
-    ];
+    return const [OwnedNativeResourceMustBeDisposed()];
   }
 }

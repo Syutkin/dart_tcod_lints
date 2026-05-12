@@ -1,6 +1,6 @@
 # dart_tcod_lints
 
-Custom lint rules for `dart_tcod`.
+Custom lint rules for [`dart_tcod`](https://github.com/Andron77732/dart_tcod).
 
 The package provides project-specific static checks for native resource lifecycle safety.
 
