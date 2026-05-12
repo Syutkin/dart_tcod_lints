@@ -1,0 +1,7 @@
+analyzer:
+  plugins:
+    - custom_lint
+
+custom_lint:
+  rules:
+    - owned_native_resource_must_be_disposed
